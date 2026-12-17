@@ -323,6 +323,16 @@ img { display: block; max-width: 100%; }
 .photo--portrait { aspect-ratio: 4 / 5; }
 .photo--wide { aspect-ratio: 21 / 9; }
 
+img.photo--wide {
+  height: auto;
+  aspect-ratio: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  object-fit: contain;
+  user-select: auto;
+}
+
 .photo-image {
   display: block;
   width: 100%;
@@ -401,6 +411,24 @@ img { display: block; max-width: 100%; }
   background: var(--bg-surface);
   border: 3px solid var(--border-subtle);
   border-radius: var(--radius);
+}
+
+.download-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.download-card-grid {
+  grid-auto-rows: 1fr;
+}
+
+.download-card h3 {
+  min-height: 3.9em;
+}
+
+.download-card .btn {
+  align-self: flex-start;
+  margin-top: auto;
 }
 
 .card h3 {
