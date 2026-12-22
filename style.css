@@ -396,6 +396,31 @@ img.photo--wide {
   object-fit: cover;
 }
 
+.office-location {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  gap: 1.25rem;
+}
+
+.office-location img,
+.office-location iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  border: 0;
+  border-radius: var(--radius);
+}
+
+.office-location img {
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.office-location iframe {
+  height: auto;
+  min-height: 16rem;
+}
+
 .entrance-crop {
   width: 42%;
   aspect-ratio: 14 / 25;
